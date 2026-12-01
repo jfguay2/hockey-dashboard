@@ -299,12 +299,12 @@ SUMMARY:Match: ROYAL OUTAOUAIS vs Draveurs Mont-Laurier
 UID:game_925702@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Événement: Match: ROYAL OUTAOUAIS vs ÉLITES LANAUDIÈRE EST\nStatut: Conflict\nATTENTION CONFLIT (!): Conflit officiel Spordle : match #3180 programmé à 11h00 au lendemain d'un match de soirée le 6 février
+DESCRIPTION:Événement: Match: ROYAL OUTAOUAIS vs ÉLITES LANAUDIÈRE EST\nStatut: Active
 DTEND:20270207T173000Z
 LOCATION:Centre Meredith (Glace 1)
 DTSTART:20270207T160000Z
-STATUS:TENTATIVE
-SUMMARY:[!] Match: ROYAL OUTAOUAIS vs ÉLITES LANAUDIÈRE EST
+STATUS:CONFIRMED
+SUMMARY:Match: ROYAL OUTAOUAIS vs ÉLITES LANAUDIÈRE EST
 UID:game_925649@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT

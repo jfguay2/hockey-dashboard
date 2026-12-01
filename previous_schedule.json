@@ -289,9 +289,9 @@
     "home": "ROYAL OUTAOUAIS",
     "away": "ÉLITES LANAUDIÈRE EST",
     "location": "Centre Meredith (Glace 1)",
-    "status": "Conflict",
-    "is_conflict": true,
-    "conflict_note": "Conflit officiel Spordle : match #3180 programmé à 11h00 au lendemain d'un match de soirée le 6 février"
+    "status": "Active",
+    "is_conflict": false,
+    "conflict_note": null
   },
   "game_925654": {
     "id": "game_925654",
