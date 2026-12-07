@@ -38,12 +38,12 @@ SUMMARY:Pratique: Royal Outaouais M17 AA
 UID:practice_63dde4dd-c091-430e-964b-7496ac21d61b@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Événement: Match: CYCLONES vs ROYAL OUTAOUAIS\nStatut: Conflict\nATTENTION CONFLIT (!): Conflit officiel Spordle : deux matchs de ligue programmés le même jour (#3131 à 13h30 vs Cyclones et #3136 à 18h30 vs Élites Lanaudière)
+DESCRIPTION:Événement: Match: CYCLONES vs ROYAL OUTAOUAIS\nStatut: Active
 DTEND:20261212T230000Z
 LOCATION:Aréna Roch-Lasalle (Glace 1)
 DTSTART:20261212T213000Z
-STATUS:TENTATIVE
-SUMMARY:[!] Match: CYCLONES vs ROYAL OUTAOUAIS
+STATUS:CONFIRMED
+SUMMARY:Match: CYCLONES vs ROYAL OUTAOUAIS
 UID:game_925600@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT

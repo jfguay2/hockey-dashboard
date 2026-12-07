@@ -191,9 +191,9 @@
     "home": "CYCLONES",
     "away": "ROYAL OUTAOUAIS",
     "location": "Aréna Roch-Lasalle (Glace 1)",
-    "status": "Conflict",
-    "is_conflict": true,
-    "conflict_note": "Conflit officiel Spordle : deux matchs de ligue programmés le même jour (#3131 à 13h30 vs Cyclones et #3136 à 18h30 vs Élites Lanaudière)"
+    "status": "Active",
+    "is_conflict": false,
+    "conflict_note": null
   },
   "game_925605": {
     "id": "game_925605",
