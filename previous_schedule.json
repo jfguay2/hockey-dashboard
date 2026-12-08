@@ -186,14 +186,14 @@
     "spordle_id": 925600,
     "type": "game",
     "summary": "Match: CYCLONES vs ROYAL OUTAOUAIS",
-    "date": "2026-12-12T21:30:00.000Z",
-    "end_date": "2026-12-12T23:00:00.000Z",
+    "date": "2026-12-12T16:00:00.000Z",
+    "end_date": "2026-12-12T17:30:00.000Z",
     "home": "CYCLONES",
     "away": "ROYAL OUTAOUAIS",
     "location": "Aréna Roch-Lasalle (Glace 1)",
-    "status": "Active",
-    "is_conflict": false,
-    "conflict_note": null
+    "status": "Conflict",
+    "is_conflict": true,
+    "conflict_note": "Conflit officiel Spordle : deux matchs de ligue programmés le même jour (#3131 à 13h30 vs Cyclones et #3136 à 18h30 vs Élites Lanaudière)"
   },
   "game_925605": {
     "id": "game_925605",
@@ -205,9 +205,9 @@
     "home": "ÉLITES LANAUDIÈRE EST",
     "away": "ROYAL OUTAOUAIS",
     "location": "Arena Le Gardeur (Glace 1)",
-    "status": "Active",
-    "is_conflict": false,
-    "conflict_note": null
+    "status": "Conflict",
+    "is_conflict": true,
+    "conflict_note": "Conflit officiel Spordle : deux matchs de ligue programmés le même jour (#3131 à 13h30 vs Cyclones et #3136 à 18h30 vs Élites Lanaudière)"
   },
   "game_925615": {
     "id": "game_925615",
@@ -443,6 +443,20 @@
     "home": "ROYAL OUTAOUAIS",
     "away": "COLLÈGE JEAN DE LA MENNAIS",
     "location": "Centre Marcel-Dionne (Glace 1)",
+    "status": "Active",
+    "is_conflict": false,
+    "conflict_note": null
+  },
+  "game_1056235": {
+    "id": "game_1056235",
+    "spordle_id": 1056235,
+    "type": "game",
+    "summary": "Match: EXPRESS RICHELIEU vs ROYAL OUTAOUAIS",
+    "date": "2027-01-29T14:15:00.000Z",
+    "end_date": "2027-01-29T15:30:00.000Z",
+    "home": "EXPRESS RICHELIEU",
+    "away": "ROYAL OUTAOUAIS",
+    "location": "Centre Sportif Marc-Simoneau (Glace 2)",
     "status": "Active",
     "is_conflict": false,
     "conflict_note": null
