@@ -38,12 +38,12 @@ SUMMARY:Pratique: Royal Outaouais M17 AA
 UID:practice_63dde4dd-c091-430e-964b-7496ac21d61b@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Événement: Match: CYCLONES vs ROYAL OUTAOUAIS\nStatut: Conflict\nATTENTION CONFLIT (!): Conflit officiel Spordle : deux matchs de ligue programmés le même jour (#3131 à 13h30 vs Cyclones et #3136 à 18h30 vs Élites Lanaudière)
+DESCRIPTION:Événement: Match: CYCLONES vs ROYAL OUTAOUAIS\nStatut: Active
 DTEND:20261212T173000Z
 LOCATION:Aréna Roch-Lasalle (Glace 1)
 DTSTART:20261212T160000Z
-STATUS:TENTATIVE
-SUMMARY:[!] Match: CYCLONES vs ROYAL OUTAOUAIS
+STATUS:CONFIRMED
+SUMMARY:Match: CYCLONES vs ROYAL OUTAOUAIS
 UID:game_925600@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT
@@ -146,12 +146,12 @@ SUMMARY:Pratique: Royal Outaouais M17 AA
 UID:practice_ed464995-795c-4560-81e6-53a3dc363a86@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Événement: Match: ÉLITES LANAUDIÈRE EST vs ROYAL OUTAOUAIS\nStatut: Conflict\nATTENTION CONFLIT (!): Conflit officiel Spordle : deux matchs de ligue programmés le même jour (#3131 à 13h30 vs Cyclones et #3136 à 18h30 vs Élites Lanaudière)
+DESCRIPTION:Événement: Match: ÉLITES LANAUDIÈRE EST vs ROYAL OUTAOUAIS\nStatut: Active
 DTEND:20261213T010000Z
 LOCATION:Arena Le Gardeur (Glace 1)
 DTSTART:20261212T233000Z
-STATUS:TENTATIVE
-SUMMARY:[!] Match: ÉLITES LANAUDIÈRE EST vs ROYAL OUTAOUAIS
+STATUS:CONFIRMED
+SUMMARY:Match: ÉLITES LANAUDIÈRE EST vs ROYAL OUTAOUAIS
 UID:game_925605@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT
