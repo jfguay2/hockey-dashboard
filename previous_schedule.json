@@ -671,6 +671,20 @@
     "is_conflict": false,
     "conflict_note": null
   },
+  "practice_7199d948-db73-40c8-88d2-ffacc55bf2ab": {
+    "id": "practice_7199d948-db73-40c8-88d2-ffacc55bf2ab",
+    "spordle_id": "7199d948-db73-40c8-88d2-ffacc55bf2ab",
+    "type": "practice",
+    "summary": "Pratique: Royal Outaouais M17 AA",
+    "date": "2027-01-02T20:15:00.000Z",
+    "end_date": "2027-01-02T21:15:00.000Z",
+    "home": "ROYAL OUTAOUAIS",
+    "away": null,
+    "location": "Complexe Branchaud-Brière (Kruger)",
+    "status": "Active",
+    "is_conflict": false,
+    "conflict_note": null
+  },
   "practice_79b3255b-3cab-4f9c-9c6a-b3d0fc5db384": {
     "id": "practice_79b3255b-3cab-4f9c-9c6a-b3d0fc5db384",
     "spordle_id": "79b3255b-3cab-4f9c-9c6a-b3d0fc5db384",
@@ -821,6 +835,20 @@
     "home": "ROYAL OUTAOUAIS",
     "away": null,
     "location": "Complexe Branchaud-Brière (Kruger)",
+    "status": "Active",
+    "is_conflict": false,
+    "conflict_note": null
+  },
+  "practice_d8e13773-fe02-4661-8bc3-1b7671836d57": {
+    "id": "practice_d8e13773-fe02-4661-8bc3-1b7671836d57",
+    "spordle_id": "d8e13773-fe02-4661-8bc3-1b7671836d57",
+    "type": "practice",
+    "summary": "Pratique: Royal Outaouais M17 AA",
+    "date": "2027-01-03T17:30:00.000Z",
+    "end_date": "2027-01-03T19:00:00.000Z",
+    "home": "ROYAL OUTAOUAIS",
+    "away": null,
+    "location": "Centre Meredith (Glace 1)",
     "status": "Active",
     "is_conflict": false,
     "conflict_note": null

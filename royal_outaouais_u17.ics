@@ -308,6 +308,15 @@ SUMMARY:Match: ROYAL OUTAOUAIS vs OLYMPIQUES OUTAOUAIS
 UID:game_925615@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Événement: Pratique: Royal Outaouais M17 AA\nStatut: Active
+DTEND:20270102T211500Z
+LOCATION:Complexe Branchaud-Brière (Kruger)
+DTSTART:20270102T201500Z
+STATUS:CONFIRMED
+SUMMARY:Pratique: Royal Outaouais M17 AA
+UID:practice_7199d948-db73-40c8-88d2-ffacc55bf2ab@royal-outaouais.lheq
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Événement: Match: ROYAL OUTAOUAIS vs Draveurs Mont-Laurier\nStatut: Active
 DTEND:20261129T030000Z
 LOCATION:Centre Slush Puppie (Slush Puppie)
@@ -459,6 +468,15 @@ DTSTART:20261018T004500Z
 STATUS:CONFIRMED
 SUMMARY:Match: ARMADA JR 1 vs ROYAL OUTAOUAIS
 UID:game_925520@royal-outaouais.lheq
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Événement: Pratique: Royal Outaouais M17 AA\nStatut: Active
+DTEND:20270103T190000Z
+LOCATION:Centre Meredith (Glace 1)
+DTSTART:20270103T173000Z
+STATUS:CONFIRMED
+SUMMARY:Pratique: Royal Outaouais M17 AA
+UID:practice_d8e13773-fe02-4661-8bc3-1b7671836d57@royal-outaouais.lheq
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Événement: Pratique: Royal Outaouais M17 AA\nStatut: Active
