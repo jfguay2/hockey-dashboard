@@ -261,9 +261,9 @@
     "home": "ARMADA JR 2",
     "away": "ROYAL OUTAOUAIS",
     "location": "Aréna de Blainville (Glace 1)",
-    "status": "Conflict",
-    "is_conflict": true,
-    "conflict_note": "Conflit d'horaire officiel signalé dans Spordle"
+    "status": "Active",
+    "is_conflict": false,
+    "conflict_note": null
   },
   "game_925637": {
     "id": "game_925637",
